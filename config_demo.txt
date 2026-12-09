@@ -1,4 +1,6 @@
-# Configuração para a apresentação: poucas vagas para lotar rápido
+# Configuração para a apresentação: poucas vagas para lotar rápido.
+# Sensores começam pausados: os carros só entram/saem pelo menu (2 e 3)
+# até alguém ligar os sensores com a opção 4.
 total_vagas=3
 intervalo_sensor=3
-sensores_ativos=1
+sensores_ativos=0

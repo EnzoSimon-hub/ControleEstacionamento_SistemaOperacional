@@ -1,21 +1,29 @@
-[2026-12-09 16:44:48] [INICIO] === Nova execução ===
-[2026-12-09 16:44:48] [CONFIG] total_vagas=3 intervalo_sensor=3 sensores_ativos=1
-[2026-12-09 16:44:51] [ENTRADA] Carro #1 liberado (sensor) - vagas livres 2/3
-[2026-12-09 16:44:51] [CANCELA] Cancela de entrada ABERTA
-[2026-12-09 16:44:52] [CANCELA] Cancela de entrada FECHADA
-[2026-12-09 16:44:54] [ENTRADA] Carro #2 liberado (sensor) - vagas livres 1/3
-[2026-12-09 16:44:54] [CANCELA] Cancela de entrada ABERTA
-[2026-12-09 16:44:55] [CANCELA] Cancela de entrada FECHADA
-[2026-12-09 16:44:55] [COMANDO] Sensores pausados
-[2026-12-09 16:44:56] [ENTRADA] Carro #3 liberado (manual) - vagas livres 0/3
-[2026-12-09 16:44:56] [CANCELA] Cancela de entrada ABERTA
-[2026-12-09 16:44:57] [CANCELA] Cancela de entrada FECHADA
-[2026-12-09 16:44:57] [NEGADO] Carro barrado na entrada (manual): estacionamento LOTADO (3/3)
-[2026-12-09 16:44:57] [NEGADO] Carro barrado na entrada (manual): estacionamento LOTADO (3/3)
-[2026-12-09 16:44:57] [NEGADO] Carro barrado na entrada (manual): estacionamento LOTADO (3/3)
-[2026-12-09 16:45:02] [AVISO] Opção inválida no menu: 'abc'
-[2026-12-09 16:45:02] [SAIDA] Carro saiu (manual) - vagas livres 1/3
-[2026-12-09 16:45:02] [CANCELA] Cancela de saída ABERTA
-[2026-12-09 16:45:03] [CANCELA] Cancela de saída FECHADA
-[2026-12-09 16:45:05] [COMANDO] Encerramento solicitado (opção 0)
-[2026-12-09 16:45:05] [FIM] Sistema encerrado
+[2026-12-09 17:14:01] [INICIO] === Nova execução ===
+[2026-12-09 17:14:01] [CONFIG] total_vagas=3 intervalo_sensor=3 sensores_ativos=0
+[2026-12-09 17:14:02] [ENTRADA] Carro #1 liberado (manual) - vagas livres 2/3
+[2026-12-09 17:14:02] [CANCELA] Cancela de entrada ABERTA
+[2026-12-09 17:14:03] [CANCELA] Cancela de entrada FECHADA
+[2026-12-09 17:14:03] [ENTRADA] Carro #2 liberado (manual) - vagas livres 1/3
+[2026-12-09 17:14:03] [CANCELA] Cancela de entrada ABERTA
+[2026-12-09 17:14:04] [CANCELA] Cancela de entrada FECHADA
+[2026-12-09 17:14:04] [ENTRADA] Carro #3 liberado (manual) - vagas livres 0/3
+[2026-12-09 17:14:04] [CANCELA] Cancela de entrada ABERTA
+[2026-12-09 17:14:05] [CANCELA] Cancela de entrada FECHADA
+[2026-12-09 17:14:05] [NEGADO] Carro barrado na entrada (manual): estacionamento LOTADO (3/3)
+[2026-12-09 17:14:06] [SAIDA] Carro saiu (manual) - vagas livres 1/3
+[2026-12-09 17:14:06] [CANCELA] Cancela de saída ABERTA
+[2026-12-09 17:14:07] [CANCELA] Cancela de saída FECHADA
+[2026-12-09 17:14:08] [COMANDO] Sensores retomados
+[2026-12-09 17:14:11] [SAIDA] Carro saiu (sensor) - vagas livres 2/3
+[2026-12-09 17:14:11] [CANCELA] Cancela de saída ABERTA
+[2026-12-09 17:14:12] [CANCELA] Cancela de saída FECHADA
+[2026-12-09 17:14:14] [ENTRADA] Carro #4 liberado (sensor) - vagas livres 1/3
+[2026-12-09 17:14:14] [CANCELA] Cancela de entrada ABERTA
+[2026-12-09 17:14:15] [CANCELA] Cancela de entrada FECHADA
+[2026-12-09 17:14:17] [ENTRADA] Carro #5 liberado (sensor) - vagas livres 0/3
+[2026-12-09 17:14:17] [CANCELA] Cancela de entrada ABERTA
+[2026-12-09 17:14:18] [CANCELA] Cancela de entrada FECHADA
+[2026-12-09 17:14:18] [COMANDO] Sensores pausados
+[2026-12-09 17:14:19] [AVISO] Opção inválida no menu: 'abc'
+[2026-12-09 17:14:20] [COMANDO] Encerramento solicitado (opção 0)
+[2026-12-09 17:14:20] [FIM] Sistema encerrado

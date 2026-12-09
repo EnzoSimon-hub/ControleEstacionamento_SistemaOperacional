@@ -24,7 +24,7 @@ make clean
 
 ```bash
 ./estacionamento                    # usa config.txt
-./estacionamento config_demo.txt    # 3 vagas, para a apresentação
+./estacionamento config_demo.txt    # 3 vagas, sensores começam pausados (apresentação)
 ```
 
 Em outro terminal, acompanhe o que as threads fazem em tempo real:
@@ -130,12 +130,17 @@ grava tudo → libera recursos. Nenhum evento é perdido.
 
 Dois terminais: `./estacionamento config_demo.txt` e `tail -f log.txt`.
 
-1. Mostrar `config_demo.txt`.
-2. Rodar: os sensores geram carros e o log anda no outro terminal.
-3. Pausar sensores (4), entradas manuais (2) até lotar → `NEGADO`.
-4. Digitar `abc` ou `9` → opção inválida no log.
-5. Trocar para `total_vagas=-5`, reiniciar → padrão usado + `AVISO`.
-6. Opção 0 → encerramento limpo; `ls -l log.txt` → `-rw-------`.
-7. Mostrar no código: fila (`src/fila.c`), controlador, sensores, logger.
+O `config_demo.txt` começa com os sensores pausados, então nada acontece sozinho: vocês
+decidem cada entrada e saída.
+
+1. Mostrar `config_demo.txt` (3 vagas, `sensores_ativos=0`).
+2. Entradas manuais (2) até lotar → `ENTRADA` + `CANCELA` aberta/fechada no log; a 4ª → `NEGADO`.
+3. Saída manual (3) → `SAIDA`, uma vaga volta.
+4. Ligar os sensores (4) → a tarefa periódica gera carros sozinha a cada 3 s no `tail -f`.
+   Pausar de novo (4).
+5. Digitar `abc` ou `9` → opção inválida no log.
+6. Trocar para `total_vagas=-5`, reiniciar → padrão usado + `AVISO`.
+7. Opção 0 → encerramento limpo; `ls -l log.txt` → `-rw-------`.
+8. Mostrar no código: fila (`src/fila.c`), controlador, sensores, logger.
 
 Design e plano de implementação: pasta `docs/`.
