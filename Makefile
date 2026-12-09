@@ -1,6 +1,7 @@
 # Makefile do Mini SO de Estacionamento
 #   make             -> compila ./estacionamento
 #   make test        -> compila e roda os testes de unidade (tests/test_*.c)
+#   make integracao  -> roda o programa inteiro em cenários (tests/integracao.sh)
 #   make clean       -> apaga build/ e o executável
 # EXTRA permite acrescentar flags (ex.: make test EXTRA=-fsanitize=thread)
 
@@ -33,10 +34,13 @@ build/test_%: tests/test_%.c $(LIB_OBJS) $(HEADERS) $(wildcard tests/*.h) | buil
 test: $(TESTS)
 	@set -e; for t in $(TESTS); do ./$$t; done
 
+integracao: estacionamento
+	bash tests/integracao.sh ./estacionamento
+
 build:
 	mkdir -p build
 
 clean:
 	rm -rf build estacionamento
 
-.PHONY: all test clean
+.PHONY: all test integracao clean
