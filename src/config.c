@@ -59,7 +59,7 @@ static void aplicar(Config *cfg, const char *chave, const char *valor) {
     }
 
     if (!converter_int(valor, min, max, destino))
-        log_registrar("AVISO", "Config: valor inválido para %s ('%.40s'), usando padrão %d (faixa %d-%d)",
+        log_registrar("AVISO", "Config: valor inválido para %s ('%.40s'), mantendo %d (faixa %d-%d)",
                       chave, valor, *destino, min, max);
 }
 
