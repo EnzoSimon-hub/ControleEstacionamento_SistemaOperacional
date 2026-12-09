@@ -1,0 +1,3 @@
+# Força LF em tudo: scripts .sh e Makefile quebram no Linux com CRLF
+* text=auto eol=lf
+*.pdf binary
