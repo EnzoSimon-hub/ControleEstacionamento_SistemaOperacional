@@ -1,0 +1,12 @@
+# Configuração do Mini SO de Estacionamento
+# Formato: chave=valor (linhas com # são comentários)
+# Valores inválidos são ignorados: o programa usa o padrão e avisa no log.txt
+
+# Número de vagas do estacionamento (1 a 1000, padrão 10)
+total_vagas=10
+
+# Segundos entre leituras dos sensores das cancelas (1 a 60, padrão 3)
+intervalo_sensor=3
+
+# 1 = sensores ligados ao iniciar, 0 = começam pausados (padrão 1)
+sensores_ativos=1

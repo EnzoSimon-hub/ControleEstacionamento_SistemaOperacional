@@ -1,0 +1,4 @@
+# Configuração para a apresentação: poucas vagas para lotar rápido
+total_vagas=3
+intervalo_sensor=3
+sensores_ativos=1

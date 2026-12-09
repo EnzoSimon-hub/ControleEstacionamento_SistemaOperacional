@@ -2,6 +2,7 @@
 #   make             -> compila ./estacionamento
 #   make test        -> compila e roda os testes de unidade (tests/test_*.c)
 #   make integracao  -> roda o programa inteiro em cenários (tests/integracao.sh)
+#   make sanitize    -> roda todos os testes com -fsanitize=thread e address
 #   make clean       -> apaga build/ e o executável
 # EXTRA permite acrescentar flags (ex.: make test EXTRA=-fsanitize=thread)
 
@@ -37,10 +38,18 @@ test: $(TESTS)
 integracao: estacionamento
 	bash tests/integracao.sh ./estacionamento
 
+# Recompila tudo com detectores de condição de corrida e de erros de memória
+sanitize:
+	$(MAKE) clean
+	$(MAKE) test integracao EXTRA=-fsanitize=thread
+	$(MAKE) clean
+	$(MAKE) test integracao EXTRA="-fsanitize=address,undefined"
+	$(MAKE) clean
+
 build:
 	mkdir -p build
 
 clean:
 	rm -rf build estacionamento
 
-.PHONY: all test integracao clean
+.PHONY: all test integracao sanitize clean
